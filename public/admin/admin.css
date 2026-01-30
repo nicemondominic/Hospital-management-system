@@ -1,0 +1,211 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  display: flex;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 220px;
+  background: #17212b;
+  color: white;
+  height: 100vh;
+  padding: 20px;
+}
+
+.sidebar a {
+  display: block;
+  color: white;
+  margin: 15px 0;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.sidebar a:hover {
+  color: #1abc9c;
+}
+
+#title {
+  position: sticky;
+  top: 0;
+  background: #f4f6f8;
+  padding: 10px 0;
+  z-index: 5;
+}
+
+
+.content {
+  margin-left: 240px; /* sidebar width + gap */
+  padding: 30px;
+  width: 100%;
+  background: #f4f6f8;
+   overflow-y: auto; /
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.form-card {
+  background: #ffffff;
+  padding: 25px;
+  max-width: 800px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.form-card h2 {
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 14px;
+  margin-bottom: 5px;
+  color: #555;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.form-group textarea {
+  resize: none;
+  height: 80px;
+}
+
+.form-actions {
+  margin-top: 20px;
+  text-align: right;
+}
+
+.form-actions button {
+  background: #3498db;
+  color: #fff;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.form-actions button:hover {
+  background: #2980b9;
+}
+
+.btn-edit {
+  background-color: #3498db;
+  color: #ffffff;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 5px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-edit:hover {
+  background-color: #2980b9;
+  transform: scale(1.05);
+}
+
+.btn-edit:active {
+  transform: scale(0.98);
+}
+
+/* =========================
+   MODERN ADMIN TABLE STYLE
+========================= */
+
+.table-wrapper {
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+  
+  overflow-y: auto;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  min-width: 700px;
+}
+
+/* Header */
+table thead {
+  background: #2c3e50;
+  color: #ffffff;
+}
+
+table thead th {
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+  position: sticky;
+  top: 0;
+}
+
+/* Body */
+table tbody tr {
+  transition: background 0.2s ease;
+}
+
+table tbody tr:nth-child(even) {
+  background: #f8f9fa;
+}
+
+table tbody tr:hover {
+  background: #eaf2ff;
+}
+
+table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #e0e0e0;
+  color: #333;
+}
+
+/* Action buttons inside table */
+table td button {
+  margin-right: 5px;
+}
+
+/* Empty row */
+.table-empty {
+  text-align: center;
+  padding: 15px;
+  color: #888;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  table {
+    font-size: 13px;
+  }
+}
